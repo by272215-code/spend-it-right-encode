@@ -1,0 +1,63 @@
+{
+  "split_date": "2018-04-01",
+  "train_rows": 11781,
+  "test_rows": 4526,
+  "total_posts": 16307,
+  "creators": 1422,
+  "date_min": "2017-05-27",
+  "date_max": "2018-06-13",
+  "engagement": {
+    "model": {
+      "mae": 7895.245311664961,
+      "rmse": 39931.57870711823,
+      "r2": 0.43091906414209624,
+      "median_absolute_error": 873.2840966897793
+    },
+    "baseline_creator_recent_median": {
+      "mae": 8179.017241545788,
+      "rmse": 40058.769645561195,
+      "r2": 0.4272879923489926,
+      "median_absolute_error": 913.5623150700155
+    },
+    "baseline_category_median": {
+      "mae": 13182.965197121148,
+      "rmse": 53694.9446578129,
+      "r2": -0.028982228707689517,
+      "median_absolute_error": 1341.1213540913523
+    },
+    "baseline_naive_heuristic": {
+      "mae": 13170.946774840271,
+      "rmse": 53664.660760411185,
+      "r2": -0.02782186603716985,
+      "median_absolute_error": 1369.5006948348555
+    },
+    "llm_baseline": "pending - not run; no LLM numbers are claimed",
+    "interval_80": {
+      "coverage": 0.7335395492708794,
+      "median_width_ratio_hi_over_lo": 4.805367504105588
+    }
+  },
+  "views": {
+    "model": {
+      "mae": 253581.15523108607,
+      "rmse": 968939.4510694427,
+      "r2": 0.28676501817627453,
+      "median_absolute_error": 71460.84472361414
+    }
+  },
+  "plan_backtest": {
+    "budget_simulated_inr": 1000000,
+    "eligible_creators": 522,
+    "our_picks": {
+      "spent_simulated_inr": 896242.5325221297,
+      "posts_bought": 14,
+      "actual_engagement_of_bought_posts": 896772.0
+    },
+    "biggest_creators": {
+      "spent_simulated_inr": 898980.7124381701,
+      "posts_bought": 3,
+      "actual_engagement_of_bought_posts": 374317.0
+    },
+    "note": "Prices simulated at Rs 0.25 per prior median view, capped; actual engagement is the creator's median test-period engagement per post."
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spend It Right — AI Creator Campaign Planner</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Spend<span>It</span>Right</div>
+  <div class="tag">Tell us the goal. AI works out who to back, how much to spend, and what to expect.</div>
+</header>
+
+<main>
+  <section class="card ask">
+    <label for="goal">What do you want to achieve?</label>
+    <textarea id="goal" rows="2">We are launching a sunscreen for college students and we have ₹10 lakh.</textarea>
+    <div class="row">
+      <div class="budget-box">
+        <label for="budget">Budget (₹)</label>
+        <input id="budget" type="number" value="1000000" min="10000" step="10000">
+      </div>
+      <button id="planBtn">Make my plan</button>
+    </div>
+    <div class="examples">
+      Try:
+      <button class="chip" data-goal="We are launching a sunscreen for college students and we have ₹10 lakh." data-budget="1000000">Sunscreen for college students · ₹10 lakh</button>
+      <button class="chip" data-goal="Launch our new smartphone app for working professionals, budget 8 lakh" data-budget="800000">Smartphone app · ₹8 lakh</button>
+      <button class="chip" data-goal="Promote an online coding course for students with 6 lakh" data-budget="600000">Coding course · ₹6 lakh</button>
+      <button class="chip" data-goal="Launch a protein supplement for gym-going men, budget 12 lakh" data-budget="1200000">Protein supplement · ₹12 lakh</button>
+    </div>
+    <p class="fineprint">No forms, no filters. The goal is understood by a transparent rule-based parser;
+    every number comes from our trained model, real posts data, your budget, or a labelled simulated price.</p>
+  </section>
+
+  <section id="result" class="hidden">
+    <div class="card summary">
+      <h2 id="summaryTitle">Your plan</h2>
+      <p id="understood" class="understood"></p>
+      <div class="stats" id="stats"></div>
+      <div class="followups">
+        <button class="chip" id="cutBudget">Cut the budget to ₹6,00,000</button>
+        <button class="chip" id="raiseBudget">Raise the budget to ₹15,00,000</button>
+        <span class="follow-input">
+          <input id="followUp" type="text" placeholder="Or type: Cut the budget to ₹6 lakh">
+          <button id="followBtn">Update plan</button>
+        </span>
+      </div>
+      <p id="followNote" class="note"></p>
+    </div>
+
+    <div class="card">
+      <h3>Who to back</h3>
+      <div class="table-wrap">
+      <table id="planTable">
+        <thead><tr>
+          <th>Creator</th><th>Category</th><th>Typical views</th><th>Posts</th>
+          <th>Price / post*</th><th>Spend*</th><th>Expected engagement / post (80% range)</th>
+          <th>Trust</th><th>Why this creator · risk</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+      </div>
+      <p class="fineprint" id="priceNote"></p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>What was given up, and what could prove this wrong</h3>
+        <ul id="tradeoffs"></ul>
+        <div id="disagreements"></div>
+      </div>
+      <div class="card">
+        <h3>Why not this creator?</h3>
+        <div id="notSelected"></div>
+      </div>
+    </div>
+
+    <div class="card agents">
+      <h3>Three agents, one answer</h3>
+      <div class="agent-grid">
+        <div><strong>Trend Scout</strong><p>Which topics are growing in recent weeks, from real post history.</p></div>
+        <div><strong>Influencer Intel</strong><p>A model we trained on 16,307 real posts predicts each creator's next post, with an honest range.</p></div>
+        <div><strong>Campaign Auditor</strong><p>Checks whether the numbers look trustworthy and suit the brand. Flags are checks, not accusations.</p></div>
+      </div>
+      <p class="fineprint" id="dataNote"></p>
+      <p class="fineprint">Model check on later posts: MAE and interval coverage are reported in
+      <a href="/api/metrics">/api/metrics</a> and results/RESULTS.md. Creator names are hidden.</p>
+    </div>
+  </section>
+  <p id="error" class="error"></p>
+</main>
+<footer>Spend It Right · EnCode 2027 prototype · Prices marked * are simulated</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
