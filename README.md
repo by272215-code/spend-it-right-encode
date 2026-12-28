@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spend It Right — AI-native creator campaign planner
 
 EnCode 2027 (IIT Guwahati, UDGAM) Round 1 prototype for the Live2.ai problem
@@ -81,3 +82,7 @@ simulated prices. See `data/README.md` and `report/report.md`.
 - `data/processed/posts_anonymized.csv` — anonymised real posts
 - `models/models.pkl`, `results/` — trained models and metrics
 - `report/report.md` — 5-page report draft
+=======
+# spend-it-right-encode
+ AI-native creator campaign planner for EnCode 2027 (IIT Guwahati UDGAM) — type a goal and budget, get a creator spending plan with expected engagement ranges, reasons and risks.
+>>>>>>> fd92527b3b0ebe6bc7f62ddc0ca3ddd0e698fa9f
